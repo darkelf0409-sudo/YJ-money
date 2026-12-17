@@ -3,16 +3,16 @@
   "short_name": "YJ-머니",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#3182f6",
+  "background_color": "#ff2a1f",
+  "theme_color": "#ff2a1f",
   "icons": [
     {
-      "src": "https://via.placeholder.com/192x192.png?text=YJ",
+      "src": "icon.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "https://via.placeholder.com/512x512.png?text=YJ",
+      "src": "icon.png",
       "sizes": "512x512",
       "type": "image/png"
     }
